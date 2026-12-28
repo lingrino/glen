@@ -7,7 +7,7 @@ require (
 	github.com/olekukonko/tablewriter v1.1.5
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
-	gitlab.com/gitlab-org/api/client-go/v3 v3.70.0
+	gitlab.com/gitlab-org/api/client-go/v3 v3.73.0
 )
 
 require (
