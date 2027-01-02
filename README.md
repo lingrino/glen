@@ -1,5 +1,7 @@
 # Glen
 
+**Archived:** I no longer maintain this project. Feel free to fork it or rewrite it.
+
 [![Glen](assets/logo-md.png?raw=true)](assets/logo-md.png "Glen")
 
 [![PkgGoDev](https://pkg.go.dev/badge/github.com/lingrino/glen/glen)](https://pkg.go.dev/github.com/lingrino/glen/glen)
